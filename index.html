@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Charte du pôle action sociale — CCAS</title>
+  <style>
+    :root{
+      --bg:#f7f9fb; --card:#ffffff; --text:#0b2540; --accent:#0b6fa4; --muted:#4b5b6b;
+      --maxw:900px; --radius:12px; --pad:22px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;padding:36px; background:linear-gradient(180deg,var(--bg),#eef5fb 60%);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:var(--text); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    }
+    .wrap{max-width:var(--maxw);margin:0 auto}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .logo{
+      height:64px;width:64px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0b9ad6);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px
+    }
+    h1{font-size:1.4rem;margin:0}
+    p.lead{margin:8px 0 0;color:var(--muted)}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:var(--pad);box-shadow:0 8px 30px rgba(11,37,64,0.07)}
+    .meta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+    .tag{background:#eef8ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px}
+
+    article{line-height:1.6;color:var(--text)}
+    article h2{font-size:1.05rem;margin-top:18px}
+    article p{margin:10px 0}
+
+    footer{margin-top:18px;color:var(--muted);font-size:0.9rem}
+
+    /* Controls */
+    .controls{display:flex;gap:8px;margin-bottom:12px}
+    button.ctrl{background:none;border:1px solid #d7e9f5;padding:8px 10px;border-radius:8px;cursor:pointer}
+    button.ctrl:active{transform:translateY(1px)}
+
+    /* high contrast */
+    .hc{background:#0b2540;color:white}
+    .hc .card{background:#071726;color:#f6fbff}
+
+    /* responsive */
+    @media (max-width:640px){body{padding:18px} .logo{height:52px;width:52px;font-size:18px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo" aria-hidden>CCAS</div>
+      <div>
+        <h1>Charte du pôle action sociale du CCAS</h1>
+        <p class="lead">Démarche Service Public + — Respect, transparence et amélioration continue</p>
+      </div>
+    </header>
+
+    <div class="card" id="mainCard">
+      <div class="meta">
+        <span class="tag">SP+</span>
+        <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
+          <div class="controls" role="toolbar" aria-label="Contrôles d'affichage">
+            <button class="ctrl" id="decFont" title="Diminuer la taille de la police">A-</button>
+            <button class="ctrl" id="incFont" title="Augmenter la taille de la police">A+</button>
+            <button class="ctrl" id="toggleContrast" title="Mode contraste">Contraste</button>
+          </div>
+          <div style="display:flex;gap:8px">
+            <button class="ctrl" id="printBtn" title="Imprimer la charte">Imprimer</button>
+          </div>
+        </div>
+      </div>
+
+      <article id="charte">
+        <p>Dans le cadre de la démarche Service Public + (SP+), le pôle action sociale du Centre Communal d’Action Sociale affirme son engagement à offrir un service de qualité, fondé sur le respect, la transparence et l’amélioration continue. Cette charte traduit nos valeurs et précise les engagements que nous prenons vis-à-vis de chaque usager.</p>
+
+        <h2>Accueil et respect</h2>
+        <p>Nous nous engageons à accueillir chaque personne avec respect et bienveillance, en garantissant la confidentialité et en veillant à préserver la dignité de tous.</p>
+
+        <h2>Accès à l'information</h2>
+        <p>Parce que l’accès à l’information est un droit fondamental, nous veillons à fournir des renseignements clairs, fiables et accessibles, adaptés aux besoins de chacun.</p>
+
+        <h2>Orientation et simplification des démarches</h2>
+        <p>Conscients que les situations sociales peuvent être complexes, nous nous attachons à proposer une orientation personnalisée et à simplifier les démarches administratives, en limitant les justificatifs demandés et en développant des outils numériques inclusifs, tout en maintenant un accompagnement humain.</p>
+
+        <h2>Délais et suivi</h2>
+        <p>Nos équipes s’engagent à répondre dans des délais raisonnables et maîtrisés, en informant les usagers en cas de retard et en expliquant les raisons. Chaque personne peut bénéficier d’un accompagnement adapté à sa situation, grâce à des entretiens individualisés et un suivi social attentif.</p>
+
+        <h2>Participation de l'usager</h2>
+        <p>Le pôle action sociale du CCAS place également l’usager au cœur de l’amélioration du service : nous encourageons l’expression des avis, des suggestions et des attentes, qui sont pris en compte dans nos démarches de progrès.</p>
+
+        <h2>Formation des professionnels</h2>
+        <p>Pour garantir la qualité de notre accompagnement, nos professionnels bénéficient de formations régulières et renforcent leurs compétences tant sur le plan technique que relationnel.</p>
+
+        <h2>Transparence et amélioration continue</h2>
+        <p>Enfin, dans une logique de transparence et d’amélioration continue, nous évaluons régulièrement la qualité de nos services et mettons en œuvre les actions nécessaires pour progresser.</p>
+
+        <p>À travers cette charte, le pôle action sociale du CCAS affirme sa volonté d’offrir un service public moderne, humain et de qualité, fidèle aux engagements de la démarche SP+, et au service de tous les citoyens.</p>
+      </article>
+
+      <footer>
+        <small>Document éditable — CCAS • Pôle action sociale</small>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Accessibility controls
+    const root = document.documentElement;
+    const card = document.getElementById('mainCard');
+    const charte = document.getElementById('charte');
+    let fontSize = 100;
+
+    document.getElementById('incFont').addEventListener('click', ()=>{
+      fontSize = Math.min(140, fontSize+8);
+      charte.style.fontSize = fontSize + '%';
+    });
+    document.getElementById('decFont').addEventListener('click', ()=>{
+      fontSize = Math.max(80, fontSize-8);
+      charte.style.fontSize = fontSize + '%';
+    });
+    document.getElementById('toggleContrast').addEventListener('click', ()=>{
+      document.body.classList.toggle('hc');
+    });
+    document.getElementById('printBtn').addEventListener('click', ()=>{
+      window.print();
+    });
+
+    // Keyboard shortcuts: + / - to change font size, c for contrast
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === '+') document.getElementById('incFont').click();
+      if(e.key === '-') document.getElementById('decFont').click();
+      if(e.key.toLowerCase() === 'c') document.getElementById('toggleContrast').click();
+    });
+  </script>
+</body>
+</html>
+
+
